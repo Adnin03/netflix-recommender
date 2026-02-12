@@ -1,0 +1,10 @@
+# Abaikan file model raksasa (biar gak error di GitHub)
+*.pkl
+
+# Abaikan file cache Python (sampah sistem)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Abaikan file environment/rahasia (kalau ada)
+.env
